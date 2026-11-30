@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using Unity.Netcode;
+using TMPro;
 
 public class TaskManager : NetworkBehaviour
 {
@@ -11,6 +12,7 @@ public class TaskManager : NetworkBehaviour
     public GameObject assassinClothes;
 
     public GameObject victoryScreen;
+    public TMP_Text winnerText;
 
     private bool allTasksCompleted = false;
 
@@ -254,6 +256,18 @@ public class TaskManager : NetworkBehaviour
     {
         Debug.Log("The winner is player: " + playerID);
 
-        victoryScreen.active = true;
+        if (victoryScreen != null)
+        {
+            victoryScreen.SetActive(true);
+        }
+
+        if (winnerText != null)
+        {
+            winnerText.text = "PLAYER " + (playerID + 1) + " WINS!";
+        }
+        else
+        {
+            Debug.LogError("Winner Text is not assigned!");
+        }
     }
 }
