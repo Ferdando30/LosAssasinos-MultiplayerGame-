@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using Unity.Netcode;
+using Unity.Netcode.Components;
 using UnityEngine;
 
 public class NPCWander : MonoBehaviour
@@ -17,13 +18,22 @@ public class NPCWander : MonoBehaviour
     public float minIdleTime = 5f;
     public float maxIdleTime = 20f;
 
+    public float obstacleCheckDistance = 0.5f;
+    public LayerMask obstacleLayer;
+
     private Vector2 direction;
     private float timer;
     private bool walking = false;
     private bool atualFlipX;
 
-    void Start()
+    private void Awake()
     {
+        body = GetComponent<Rigidbody2D>();
+        body.bodyType = RigidbodyType2D.Dynamic;
+    }
+
+    void Start()
+    { 
         RandomSkinRpc();
         StartIdle();
     }
@@ -93,11 +103,40 @@ public class NPCWander : MonoBehaviour
 
     private void ChooseDirection()
     {
-        direction = new Vector2(Random.Range(-1f, 1f), Random.Range(-1f, 1f)).normalized;
+        for (int i = 0; i < 10; i++)
+        {
+            Vector2 newDirection = new Vector2(
+                Random.Range(-1f, 1f),
+                Random.Range(-1f, 1f)
+            ).normalized;
 
-        walking = true;
+            RaycastHit2D hit = Physics2D.Raycast(
+                body.position,
+                newDirection,
+                obstacleCheckDistance,
+                obstacleLayer
+            );
 
-        timer = Random.Range(minWalkTime, maxWalkTime);
+            if (!hit)
+            {
+                direction = newDirection;
+                walking = true;
+                timer = Random.Range(minWalkTime, maxWalkTime);
+                return;
+            }
+        }
+
+        StartIdle();
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        Debug.Log("NPC collided with: " + collision.gameObject.name);
+    }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        Debug.Log("NPC touching: " + collision.gameObject.name);
     }
 
     [Rpc(SendTo.Everyone)]
