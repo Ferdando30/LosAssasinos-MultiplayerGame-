@@ -15,6 +15,11 @@ public class OpenDoor : NetworkBehaviour
 
     public NetworkVariable<bool> DoorChecker = new NetworkVariable<bool>(false, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Server);
 
+    AudioManager AudioManagerObj;
+    private void Awake()
+    {
+        AudioManagerObj = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
+    }
     private void Zonas()
     {
         bool playerInside = false;
@@ -62,6 +67,7 @@ public class OpenDoor : NetworkBehaviour
     private void OnDoorChange(bool previousValue, bool newValue)
     {
         AtualizarSprite(newValue);
+        AudioManagerObj.SFXPlay(AudioManagerObj.door);
     }
 
     private void AtualizarSprite(bool isOpen)

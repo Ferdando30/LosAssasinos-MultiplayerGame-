@@ -14,6 +14,7 @@ public class AudioManager : MonoBehaviour
     public AudioClip killerClothes;
     public AudioClip knifeTask;
     public AudioClip WireCut;
+    public AudioClip door;
     void Start()
     {
         MusicSource.clip = musicafesta;

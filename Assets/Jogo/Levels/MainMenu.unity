@@ -13286,13 +13286,25 @@ MonoBehaviour:
   m_FillRect: {fileID: 338979719}
   m_HandleRect: {fileID: 1441899908}
   m_Direction: 0
-  m_MinValue: 0
-  m_MaxValue: 1
+  m_MinValue: 0.0001
+  m_MaxValue: 2
   m_WholeNumbers: 0
   m_Value: 1
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 939408896}
+        m_TargetAssemblyTypeName: SliderScript, Assembly-CSharp
+        m_MethodName: SetSFXVolume
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &447398535
 GameObject:
   m_ObjectHideFlags: 0
@@ -14339,7 +14351,7 @@ AudioSource:
   m_GameObject: {fileID: 717859003}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 5881399047565607565, guid: 1a22aaf61e6c8cc41bac4169bcae9cb7, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
@@ -14945,6 +14957,7 @@ MonoBehaviour:
   killerClothes: {fileID: 8300000, guid: 5a8049117cd12084eb210aff36b0695d, type: 3}
   knifeTask: {fileID: 8300000, guid: 494c8dd77136d784788bade21859d8f4, type: 3}
   WireCut: {fileID: 8300000, guid: c3dd1d2d8434d88429426f5059e0038d, type: 3}
+  door: {fileID: 8300000, guid: 0ffd1c68cc2a12e4e9d3536cc607796d, type: 3}
 --- !u!4 &757116106
 Transform:
   m_ObjectHideFlags: 0
@@ -15606,6 +15619,7 @@ GameObject:
   - component: {fileID: 939408895}
   - component: {fileID: 939408894}
   - component: {fileID: 939408893}
+  - component: {fileID: 939408896}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -15699,6 +15713,21 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!114 &939408896
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 939408891}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 652842b68b9e9e746adca6c6d6671f61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Slider
+  myMixer: {fileID: 24100000, guid: 1a22aaf61e6c8cc41bac4169bcae9cb7, type: 2}
+  MusicSlider: {fileID: 1848524286}
+  SfxSlider: {fileID: 412765971}
 --- !u!1 &955558255
 GameObject:
   m_ObjectHideFlags: 0
@@ -17341,7 +17370,7 @@ AudioSource:
   m_GameObject: {fileID: 1481640934}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -938245237792064792, guid: 1a22aaf61e6c8cc41bac4169bcae9cb7, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
@@ -18303,13 +18332,25 @@ MonoBehaviour:
   m_FillRect: {fileID: 726224076}
   m_HandleRect: {fileID: 1155168278}
   m_Direction: 0
-  m_MinValue: 0
-  m_MaxValue: 1
+  m_MinValue: 0.0001
+  m_MaxValue: 2
   m_WholeNumbers: 0
   m_Value: 1
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 939408896}
+        m_TargetAssemblyTypeName: SliderScript, Assembly-CSharp
+        m_MethodName: SetMusicVolume
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1914746903
 GameObject:
   m_ObjectHideFlags: 0
