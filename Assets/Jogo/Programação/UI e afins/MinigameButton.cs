@@ -9,6 +9,8 @@ public class MinigameButton : NetworkBehaviour, IPointerDownHandler, IPointerUpH
     private float currentHoldTime = 0f;
     private bool isHolding = false;
 
+    private TaskReporter taskReporter;
+
     [Header("Colliders")]
     public string currentZone = "Nenhuma";
     public Collider2D lightZone;
@@ -61,13 +63,16 @@ public class MinigameButton : NetworkBehaviour, IPointerDownHandler, IPointerUpH
         if (playerLocal != null)
             return;
 
-        foreach (NetworkObject player in FindObjectsByType<NetworkObject>(FindObjectsSortMode.None))
+        foreach (NetworkObject player in FindObjectsByType<NetworkObject>(
+            FindObjectsSortMode.None))
         {
             if (player.IsOwner && player.CompareTag("Player"))
             {
-                playerLocal = player.transform; 
+                playerLocal = player.transform;
                 animator = player.GetComponent<Animator>();
                 playerController = player.GetComponent<TopDownController>();
+                taskReporter = player.GetComponent<TaskReporter>();
+
                 break;
             }
         }
@@ -155,29 +160,34 @@ public class MinigameButton : NetworkBehaviour, IPointerDownHandler, IPointerUpH
             currentHoldTime = 0f;
             timeSlider.value = 1f;
 
-            if(currentZone == "LuzMiniGame")
+            if (currentZone == "LuzMiniGame")
             {
+                CompleteTask(0);
                 TurnLightsOffRpc();
             }
-
-            else if(currentZone == "PoisonMiniGame")
+            else if (currentZone == "PoisonMiniGame")
             {
+                CompleteTask(3);
                 PoisonDrinkRpc();
             }
             else if (currentZone == "ArmarioMiniGame")
             {
-                playerController.RandomSkinRpc();
+                if (playerController != null)
+                    playerController.RandomSkinRpc();
             }
             else if (currentZone == "PhoneMiniGame")
             {
+                CompleteTask(1);
                 PhoneBreakRpc();
             }
             else if (currentZone == "AlarmMiniGame")
             {
+                CompleteTask(4);
                 AlarmOffRpc();
             }
             else if (currentZone == "StealKnifeMiniGame")
             {
+                CompleteTask(2);
                 KnifeOffRpc();
             }
         }
@@ -221,64 +231,83 @@ public class MinigameButton : NetworkBehaviour, IPointerDownHandler, IPointerUpH
 
     //--------------------------------------------- (funções de netcoding)
 
+    private void CompleteTask(int taskIndex)
+    {
+        if (taskReporter != null)
+        {
+            taskReporter.RequestTaskCompletion(taskIndex);
+        }
+        else
+        {
+            Debug.LogError("TaskReporter not found on local player!");
+        }
+    }
+
     private void OnLightChange(bool previousValue, bool newValue)
     {
-        LightsFather.SetActive(false);
-        Lights.sprite = LightsOff;
+        LightsFather.SetActive(!newValue);
+        Lights.sprite = newValue ? LightsOff : LightsOn;
     }
 
     private void OnPoisonChange(bool previousValue, bool newValue)
     {
-        Drink.sprite = PoisonDrink;
+        Drink.sprite = newValue ? PoisonDrink : NormalDrink;
     }
 
     private void OnPhoneChange(bool previousValue, bool newValue)
     {
-        Phone.sprite = BrokenPhone;
+        Phone.sprite = newValue ? BrokenPhone : NormalPhone;
     }
 
     private void OnAlarmChange(bool previousValue, bool newValue)
     {
-        Alarm.sprite = AlarmOff;
-        AlarmLight.SetActive(false);
+        Alarm.sprite = newValue ? AlarmOff : AlarmOn;
+        AlarmLight.SetActive(!newValue);
     }
+
     private void OnStealKnifeChange(bool previousValue, bool newValue)
     {
-        stealKnife.sprite = KnifeOff;
+        stealKnife.sprite = newValue ? KnifeOff : KnifemOn;
     }
 
     [Rpc(SendTo.Server)]
     void TurnLightsOffRpc()
     {
         LightChecker.Value = true;
-        GetComponent<TaskReporter>().RequestTaskCompletion(0);
     }
 
     [Rpc(SendTo.Server)]
     void PoisonDrinkRpc()
     {
         PoisonChecker.Value = true;
-        GetComponent<TaskReporter>().RequestTaskCompletion(3);
     }
 
     [Rpc(SendTo.Server)]
     void PhoneBreakRpc()
     {
         PhoneChecker.Value = true;
-        GetComponent<TaskReporter>().RequestTaskCompletion(1);
     }
 
     [Rpc(SendTo.Server)]
     void AlarmOffRpc()
     {
         AlarmChecker.Value = true;
-        GetComponent<TaskReporter>().RequestTaskCompletion(4);
     }
 
     [Rpc(SendTo.Server)]
     void KnifeOffRpc()
     {
         StealKnifeChecker.Value = true;
-        GetComponent<TaskReporter>().RequestTaskCompletion(2);
+    }
+    public void ResetMinigames()
+    {
+        if (!IsServer)
+            return;
+
+        LightChecker.Value = false;
+        PoisonChecker.Value = false;
+        PhoneChecker.Value = false;
+        AlarmChecker.Value = false;
+        StealKnifeChecker.Value = false;
     }
 }

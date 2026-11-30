@@ -14,6 +14,7 @@ public class PlayerMask : NetworkBehaviour
 
     private Coroutine maskCoroutine;
 
+
     public void GetMask()
     {
         if (!IsServer)
@@ -35,7 +36,16 @@ public class PlayerMask : NetworkBehaviour
 
         HasMask.Value = false;
 
-        taskManager.ResetTasks();
+        taskManager = FindFirstObjectByType<TaskManager>();
+
+        if (taskManager != null)
+        {
+            taskManager.ResetTasks();
+        }
+        else
+        {
+            Debug.LogError("TaskManager could not be found when resetting tasks!");
+        }
 
         maskCoroutine = null;
     }

@@ -33,29 +33,32 @@ public class TaskManager : NetworkBehaviour
         return completedTasks[index];
     }
 
-    public void CompleteTask(int taskIndex, ulong playedID)
-    { 
+    public void CompleteTask(int taskIndex, ulong playerID)
+    {
         if (!IsServer || allTasksCompleted)
         {
             return;
         }
-        if (taskIndex < 0 || taskIndex >= completedTasks.Count)
+
+        if (taskIndex < 0 || taskIndex >= tasks.Count)
         {
             return;
         }
+
         if (completedTasks[taskIndex])
         {
             return;
-        } 
+        }
 
         completedTasks[taskIndex] = true;
 
-        if (NetworkManager.Singleton.ConnectedClients.TryGetValue(playedID, out var client))
+        if (NetworkManager.Singleton.ConnectedClients.TryGetValue(playerID, out var client))
         {
             PlayerScore score = client.PlayerObject.GetComponent<PlayerScore>();
 
             if (score != null)
             {
+                Debug.Log("Awarding point to Client ID: " + playerID);
                 score.AddPoint();
             }
         }
@@ -85,6 +88,9 @@ public class TaskManager : NetworkBehaviour
 
         foreach (var client in NetworkManager.Singleton.ConnectedClientsList)
         {
+            if (client.PlayerObject == null)
+                continue;
+
             PlayerScore score = client.PlayerObject.GetComponent<PlayerScore>();
 
             if (score == null)
@@ -93,6 +99,12 @@ public class TaskManager : NetworkBehaviour
             }
 
             int points = score.Points.Value;
+
+            Debug.Log(
+            "Client ID: " + client.ClientId +
+            " | Points: " + points +
+            " | Server sees position: " + client.PlayerObject.transform.position
+            );
 
             if (points > highestScore)
             {
@@ -105,6 +117,7 @@ public class TaskManager : NetworkBehaviour
             {
                 winners.Add(client.ClientId);
             }
+
         }
 
         if (winners.Count == 0)
@@ -113,6 +126,8 @@ public class TaskManager : NetworkBehaviour
         }
 
         ulong winnerID = winners[Random.Range(0, winners.Count)];
+
+        Debug.Log("Selected winner: " + winnerID);
 
         SpawnCostume(winnerID);
     }
@@ -171,10 +186,8 @@ public class TaskManager : NetworkBehaviour
 
     public void ResetTasks()
     {
-        if (!IsServer) 
-        { 
-            return; 
-        }
+        if (!IsServer)
+            return;
 
         for (int i = 0; i < completedTasks.Count; i++)
         {
@@ -182,5 +195,17 @@ public class TaskManager : NetworkBehaviour
         }
 
         allTasksCompleted = false;
+
+        MinigameButton minigameButton =
+            FindFirstObjectByType<MinigameButton>();
+
+        if (minigameButton != null)
+        {
+            minigameButton.ResetMinigames();
+        }
+        else
+        {
+            Debug.LogError("MinigameButton could not be found!");
+        }
     }
 }
