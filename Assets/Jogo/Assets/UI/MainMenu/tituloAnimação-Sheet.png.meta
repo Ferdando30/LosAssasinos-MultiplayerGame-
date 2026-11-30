@@ -1,0 +1,4498 @@
+fileFormatVersion: 2
+guid: da51114df61b5ac4994869950199a0dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6536302215699754807
+    second: "tituloAnima\xE7\xE3o-Sheet_0"
+  - first:
+      213: 8543550829814751432
+    second: "tituloAnima\xE7\xE3o-Sheet_1"
+  - first:
+      213: -518341758464404535
+    second: "tituloAnima\xE7\xE3o-Sheet_2"
+  - first:
+      213: -8234067723921406479
+    second: "tituloAnima\xE7\xE3o-Sheet_3"
+  - first:
+      213: -5850727812702570524
+    second: "tituloAnima\xE7\xE3o-Sheet_4"
+  - first:
+      213: -6647583038302514358
+    second: "tituloAnima\xE7\xE3o-Sheet_5"
+  - first:
+      213: 2337419125503967015
+    second: "tituloAnima\xE7\xE3o-Sheet_6"
+  - first:
+      213: 205911885437167257
+    second: "tituloAnima\xE7\xE3o-Sheet_7"
+  - first:
+      213: 3493433137038392962
+    second: "tituloAnima\xE7\xE3o-Sheet_8"
+  - first:
+      213: 7806093451257181873
+    second: "tituloAnima\xE7\xE3o-Sheet_9"
+  - first:
+      213: -8044745670825049527
+    second: "tituloAnima\xE7\xE3o-Sheet_10"
+  - first:
+      213: 4254462933196979756
+    second: "tituloAnima\xE7\xE3o-Sheet_11"
+  - first:
+      213: -2681195255368416383
+    second: "tituloAnima\xE7\xE3o-Sheet_12"
+  - first:
+      213: -6779637505192813966
+    second: "tituloAnima\xE7\xE3o-Sheet_13"
+  - first:
+      213: -5439375647658098073
+    second: "tituloAnima\xE7\xE3o-Sheet_14"
+  - first:
+      213: 5505803641394713733
+    second: "tituloAnima\xE7\xE3o-Sheet_15"
+  - first:
+      213: -4944216096148614479
+    second: "tituloAnima\xE7\xE3o-Sheet_16"
+  - first:
+      213: -887896889387946292
+    second: "tituloAnima\xE7\xE3o-Sheet_17"
+  - first:
+      213: -2383315142587585464
+    second: "tituloAnima\xE7\xE3o-Sheet_18"
+  - first:
+      213: 5870022480432766596
+    second: "tituloAnima\xE7\xE3o-Sheet_19"
+  - first:
+      213: -6397089685882375473
+    second: "tituloAnima\xE7\xE3o-Sheet_20"
+  - first:
+      213: 8030033711660059611
+    second: "tituloAnima\xE7\xE3o-Sheet_21"
+  - first:
+      213: 8712185674184872506
+    second: "tituloAnima\xE7\xE3o-Sheet_22"
+  - first:
+      213: -8080494047107355459
+    second: "tituloAnima\xE7\xE3o-Sheet_23"
+  - first:
+      213: 3635366459490122697
+    second: "tituloAnima\xE7\xE3o-Sheet_24"
+  - first:
+      213: 3050793831615927492
+    second: "tituloAnima\xE7\xE3o-Sheet_25"
+  - first:
+      213: -4897641301093459510
+    second: "tituloAnima\xE7\xE3o-Sheet_26"
+  - first:
+      213: -4721743166361081880
+    second: "tituloAnima\xE7\xE3o-Sheet_27"
+  - first:
+      213: 1546431106163753265
+    second: "tituloAnima\xE7\xE3o-Sheet_28"
+  - first:
+      213: -1033824829763619899
+    second: "tituloAnima\xE7\xE3o-Sheet_29"
+  - first:
+      213: 3368511661236920145
+    second: "tituloAnima\xE7\xE3o-Sheet_30"
+  - first:
+      213: 2145650434689402870
+    second: "tituloAnima\xE7\xE3o-Sheet_31"
+  - first:
+      213: -8758612355407857955
+    second: "tituloAnima\xE7\xE3o-Sheet_32"
+  - first:
+      213: 4719545552589859734
+    second: "tituloAnima\xE7\xE3o-Sheet_33"
+  - first:
+      213: 1706017487095158237
+    second: "tituloAnima\xE7\xE3o-Sheet_34"
+  - first:
+      213: -6560644738359023085
+    second: "tituloAnima\xE7\xE3o-Sheet_35"
+  - first:
+      213: -2424305216126298703
+    second: "tituloAnima\xE7\xE3o-Sheet_36"
+  - first:
+      213: -4330525250850034229
+    second: "tituloAnima\xE7\xE3o-Sheet_37"
+  - first:
+      213: -5671564829105074359
+    second: "tituloAnima\xE7\xE3o-Sheet_38"
+  - first:
+      213: 173965900107233662
+    second: "tituloAnima\xE7\xE3o-Sheet_39"
+  - first:
+      213: -3873563260140041083
+    second: "tituloAnima\xE7\xE3o-Sheet_40"
+  - first:
+      213: 5237581147606052983
+    second: "tituloAnima\xE7\xE3o-Sheet_41"
+  - first:
+      213: -6798654143583903329
+    second: "tituloAnima\xE7\xE3o-Sheet_42"
+  - first:
+      213: -239701119295216215
+    second: "tituloAnima\xE7\xE3o-Sheet_43"
+  - first:
+      213: 347462486197664186
+    second: "tituloAnima\xE7\xE3o-Sheet_44"
+  - first:
+      213: -6627107647907910008
+    second: "tituloAnima\xE7\xE3o-Sheet_45"
+  - first:
+      213: -283810217088554
+    second: "tituloAnima\xE7\xE3o-Sheet_46"
+  - first:
+      213: 848661021162472232
+    second: "tituloAnima\xE7\xE3o-Sheet_47"
+  - first:
+      213: -5564321916132113146
+    second: "tituloAnima\xE7\xE3o-Sheet_48"
+  - first:
+      213: 6419070895321648624
+    second: "tituloAnima\xE7\xE3o-Sheet_49"
+  - first:
+      213: -6549177256705943934
+    second: "tituloAnima\xE7\xE3o-Sheet_50"
+  - first:
+      213: 7689421264393844605
+    second: "tituloAnima\xE7\xE3o-Sheet_51"
+  - first:
+      213: 3864751896712980343
+    second: "tituloAnima\xE7\xE3o-Sheet_52"
+  - first:
+      213: 5759571532819245216
+    second: "tituloAnima\xE7\xE3o-Sheet_53"
+  - first:
+      213: 620332359090289919
+    second: "tituloAnima\xE7\xE3o-Sheet_54"
+  - first:
+      213: 5926581733370461048
+    second: "tituloAnima\xE7\xE3o-Sheet_55"
+  - first:
+      213: -6940699543240038538
+    second: "tituloAnima\xE7\xE3o-Sheet_56"
+  - first:
+      213: 3499329888713016604
+    second: "tituloAnima\xE7\xE3o-Sheet_57"
+  - first:
+      213: 4127883959230518178
+    second: "tituloAnima\xE7\xE3o-Sheet_58"
+  - first:
+      213: -1079665199606524950
+    second: "tituloAnima\xE7\xE3o-Sheet_59"
+  - first:
+      213: 1112637814254418776
+    second: "tituloAnima\xE7\xE3o-Sheet_60"
+  - first:
+      213: -3310700233187728529
+    second: "tituloAnima\xE7\xE3o-Sheet_61"
+  - first:
+      213: 47180573459057289
+    second: "tituloAnima\xE7\xE3o-Sheet_62"
+  - first:
+      213: 4702515199301104159
+    second: "tituloAnima\xE7\xE3o-Sheet_63"
+  - first:
+      213: -7495359681338920366
+    second: "tituloAnima\xE7\xE3o-Sheet_64"
+  - first:
+      213: -5772356093904013048
+    second: "tituloAnima\xE7\xE3o-Sheet_65"
+  - first:
+      213: -8872159147583010979
+    second: "tituloAnima\xE7\xE3o-Sheet_66"
+  - first:
+      213: -618318540539500357
+    second: "tituloAnima\xE7\xE3o-Sheet_67"
+  - first:
+      213: 2833624525963578835
+    second: "tituloAnima\xE7\xE3o-Sheet_68"
+  - first:
+      213: 2992661345096825609
+    second: "tituloAnima\xE7\xE3o-Sheet_69"
+  - first:
+      213: 7169069128719388139
+    second: "tituloAnima\xE7\xE3o-Sheet_70"
+  - first:
+      213: 8710141139568357329
+    second: "tituloAnima\xE7\xE3o-Sheet_71"
+  - first:
+      213: -973748218501493658
+    second: "tituloAnima\xE7\xE3o-Sheet_72"
+  - first:
+      213: 5540670019224485324
+    second: "tituloAnima\xE7\xE3o-Sheet_73"
+  - first:
+      213: -2115333832460120446
+    second: "tituloAnima\xE7\xE3o-Sheet_74"
+  - first:
+      213: -2231933596114664962
+    second: "tituloAnima\xE7\xE3o-Sheet_75"
+  - first:
+      213: -2674386702673785093
+    second: "tituloAnima\xE7\xE3o-Sheet_76"
+  - first:
+      213: -1129536097104714765
+    second: "tituloAnima\xE7\xE3o-Sheet_77"
+  - first:
+      213: -1121287786786174955
+    second: "tituloAnima\xE7\xE3o-Sheet_78"
+  - first:
+      213: -8981473918123037474
+    second: "tituloAnima\xE7\xE3o-Sheet_79"
+  - first:
+      213: -2731739571051208495
+    second: "tituloAnima\xE7\xE3o-Sheet_80"
+  - first:
+      213: 6613951294433586439
+    second: "tituloAnima\xE7\xE3o-Sheet_81"
+  - first:
+      213: -2991523698748277799
+    second: "tituloAnima\xE7\xE3o-Sheet_82"
+  - first:
+      213: -5189415043075199926
+    second: "tituloAnima\xE7\xE3o-Sheet_83"
+  - first:
+      213: 5455629835621512785
+    second: "tituloAnima\xE7\xE3o-Sheet_84"
+  - first:
+      213: -4588360799244142304
+    second: "tituloAnima\xE7\xE3o-Sheet_85"
+  - first:
+      213: -5560198013515520844
+    second: "tituloAnima\xE7\xE3o-Sheet_86"
+  - first:
+      213: 1364384444724615536
+    second: "tituloAnima\xE7\xE3o-Sheet_87"
+  - first:
+      213: -6515868010568728654
+    second: "tituloAnima\xE7\xE3o-Sheet_88"
+  - first:
+      213: -3509724760642098652
+    second: "tituloAnima\xE7\xE3o-Sheet_89"
+  - first:
+      213: -460258077055944572
+    second: "tituloAnima\xE7\xE3o-Sheet_90"
+  - first:
+      213: -3315984178217901466
+    second: "tituloAnima\xE7\xE3o-Sheet_91"
+  - first:
+      213: 4982126371092227579
+    second: "tituloAnima\xE7\xE3o-Sheet_92"
+  - first:
+      213: 93238923123087323
+    second: "tituloAnima\xE7\xE3o-Sheet_93"
+  - first:
+      213: -4160707347254633082
+    second: "tituloAnima\xE7\xE3o-Sheet_94"
+  - first:
+      213: -5768502364606790987
+    second: "tituloAnima\xE7\xE3o-Sheet_95"
+  - first:
+      213: -7133731084920691823
+    second: "tituloAnima\xE7\xE3o-Sheet_96"
+  - first:
+      213: -3895420325546863391
+    second: "tituloAnima\xE7\xE3o-Sheet_97"
+  - first:
+      213: 5231565405343041058
+    second: "tituloAnima\xE7\xE3o-Sheet_98"
+  - first:
+      213: -8286471204579894321
+    second: "tituloAnima\xE7\xE3o-Sheet_99"
+  - first:
+      213: -1828201161181638428
+    second: "tituloAnima\xE7\xE3o-Sheet_100"
+  - first:
+      213: -8957254711856163359
+    second: "tituloAnima\xE7\xE3o-Sheet_101"
+  - first:
+      213: -5783485370718582640
+    second: "tituloAnima\xE7\xE3o-Sheet_102"
+  - first:
+      213: -8930363735945059534
+    second: "tituloAnima\xE7\xE3o-Sheet_103"
+  - first:
+      213: -6597115656244079765
+    second: "tituloAnima\xE7\xE3o-Sheet_104"
+  - first:
+      213: -1952884428803208532
+    second: "tituloAnima\xE7\xE3o-Sheet_105"
+  - first:
+      213: 3618134151760607197
+    second: "tituloAnima\xE7\xE3o-Sheet_106"
+  - first:
+      213: 6058520906600722242
+    second: "tituloAnima\xE7\xE3o-Sheet_107"
+  - first:
+      213: 4680253622974343974
+    second: "tituloAnima\xE7\xE3o-Sheet_108"
+  - first:
+      213: -2723335056785702460
+    second: "tituloAnima\xE7\xE3o-Sheet_109"
+  - first:
+      213: -5818497237303424663
+    second: "tituloAnima\xE7\xE3o-Sheet_110"
+  - first:
+      213: 3878773716312319844
+    second: "tituloAnima\xE7\xE3o-Sheet_111"
+  - first:
+      213: -6502972969889219855
+    second: "tituloAnima\xE7\xE3o-Sheet_112"
+  - first:
+      213: 1037796499140366887
+    second: "tituloAnima\xE7\xE3o-Sheet_113"
+  - first:
+      213: 919889822281220671
+    second: "tituloAnima\xE7\xE3o-Sheet_114"
+  - first:
+      213: 7032798704480987630
+    second: "tituloAnima\xE7\xE3o-Sheet_115"
+  - first:
+      213: 3977114802281942660
+    second: "tituloAnima\xE7\xE3o-Sheet_116"
+  - first:
+      213: -6857494865709215962
+    second: "tituloAnima\xE7\xE3o-Sheet_117"
+  - first:
+      213: -3591094372962490090
+    second: "tituloAnima\xE7\xE3o-Sheet_118"
+  - first:
+      213: -2413359431906042828
+    second: "tituloAnima\xE7\xE3o-Sheet_119"
+  - first:
+      213: -3337493196638814799
+    second: "tituloAnima\xE7\xE3o-Sheet_120"
+  - first:
+      213: -2056388667575643697
+    second: "tituloAnima\xE7\xE3o-Sheet_121"
+  - first:
+      213: -2339769446733756317
+    second: "tituloAnima\xE7\xE3o-Sheet_122"
+  - first:
+      213: 8374462973774810979
+    second: "tituloAnima\xE7\xE3o-Sheet_123"
+  - first:
+      213: 7315394527785478937
+    second: "tituloAnima\xE7\xE3o-Sheet_124"
+  - first:
+      213: -2984305140595801447
+    second: "tituloAnima\xE7\xE3o-Sheet_125"
+  - first:
+      213: 1897025382575561397
+    second: "tituloAnima\xE7\xE3o-Sheet_126"
+  - first:
+      213: -4389420749597101815
+    second: "tituloAnima\xE7\xE3o-Sheet_127"
+  - first:
+      213: 1804952861231015762
+    second: "tituloAnima\xE7\xE3o-Sheet_128"
+  - first:
+      213: -2654976650131759495
+    second: "tituloAnima\xE7\xE3o-Sheet_129"
+  - first:
+      213: -3407513728397226886
+    second: "tituloAnima\xE7\xE3o-Sheet_130"
+  - first:
+      213: 919215777809711886
+    second: "tituloAnima\xE7\xE3o-Sheet_131"
+  - first:
+      213: 2133392423542769908
+    second: "tituloAnima\xE7\xE3o-Sheet_132"
+  - first:
+      213: 8646854034835422959
+    second: "tituloAnima\xE7\xE3o-Sheet_133"
+  - first:
+      213: 7240319398864254770
+    second: "tituloAnima\xE7\xE3o-Sheet_134"
+  - first:
+      213: 3219211321262810907
+    second: "tituloAnima\xE7\xE3o-Sheet_135"
+  - first:
+      213: 5900426534078376912
+    second: "tituloAnima\xE7\xE3o-Sheet_136"
+  - first:
+      213: 7377941194850448970
+    second: "tituloAnima\xE7\xE3o-Sheet_137"
+  - first:
+      213: -8206452260311564474
+    second: "tituloAnima\xE7\xE3o-Sheet_138"
+  - first:
+      213: -2804342267481661265
+    second: "tituloAnima\xE7\xE3o-Sheet_139"
+  - first:
+      213: -7296144920649620843
+    second: "tituloAnima\xE7\xE3o-Sheet_140"
+  - first:
+      213: 9108361187790400518
+    second: "tituloAnima\xE7\xE3o-Sheet_141"
+  - first:
+      213: 7009321333841040775
+    second: "tituloAnima\xE7\xE3o-Sheet_142"
+  - first:
+      213: 6455865190459627928
+    second: "tituloAnima\xE7\xE3o-Sheet_143"
+  - first:
+      213: 3460999765882051983
+    second: "tituloAnima\xE7\xE3o-Sheet_144"
+  - first:
+      213: 6711751905552924941
+    second: "tituloAnima\xE7\xE3o-Sheet_145"
+  - first:
+      213: 1291698555985427622
+    second: "tituloAnima\xE7\xE3o-Sheet_146"
+  - first:
+      213: -5621962796994149033
+    second: "tituloAnima\xE7\xE3o-Sheet_147"
+  - first:
+      213: 8486398942514284964
+    second: "tituloAnima\xE7\xE3o-Sheet_148"
+  - first:
+      213: -983750815660528906
+    second: "tituloAnima\xE7\xE3o-Sheet_149"
+  - first:
+      213: 3691795538936363309
+    second: "tituloAnima\xE7\xE3o-Sheet_150"
+  - first:
+      213: -6977181160905047273
+    second: "tituloAnima\xE7\xE3o-Sheet_151"
+  - first:
+      213: 1876437901876907577
+    second: "tituloAnima\xE7\xE3o-Sheet_152"
+  - first:
+      213: 1439586482876658881
+    second: "tituloAnima\xE7\xE3o-Sheet_153"
+  - first:
+      213: -92021564325837431
+    second: "tituloAnima\xE7\xE3o-Sheet_154"
+  - first:
+      213: -5213561872093964668
+    second: "tituloAnima\xE7\xE3o-Sheet_155"
+  - first:
+      213: -8813063310895053699
+    second: "tituloAnima\xE7\xE3o-Sheet_156"
+  - first:
+      213: -4700516081907446167
+    second: "tituloAnima\xE7\xE3o-Sheet_157"
+  - first:
+      213: 4916128296505883157
+    second: "tituloAnima\xE7\xE3o-Sheet_158"
+  - first:
+      213: 323476733606953160
+    second: "tituloAnima\xE7\xE3o-Sheet_159"
+  - first:
+      213: 666501045198521680
+    second: "tituloAnima\xE7\xE3o-Sheet_160"
+  - first:
+      213: -7803578921632589063
+    second: "tituloAnima\xE7\xE3o-Sheet_161"
+  - first:
+      213: 4423588159347624913
+    second: "tituloAnima\xE7\xE3o-Sheet_162"
+  - first:
+      213: 4456352817744566782
+    second: "tituloAnima\xE7\xE3o-Sheet_163"
+  - first:
+      213: -7838550252298989558
+    second: "tituloAnima\xE7\xE3o-Sheet_164"
+  - first:
+      213: 5023270120840753053
+    second: "tituloAnima\xE7\xE3o-Sheet_165"
+  - first:
+      213: -7122236258497621257
+    second: "tituloAnima\xE7\xE3o-Sheet_166"
+  - first:
+      213: 5947684989060661388
+    second: "tituloAnima\xE7\xE3o-Sheet_167"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_0"
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c01e9004c36a45a0800000000000000
+      internalID: -6536302215699754807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_1"
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 96
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c02a9bc63ac09670800000000000000
+      internalID: 8543550829814751432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_2"
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 96
+        width: 49
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c35a7ebaea7ec8f0800000000000000
+      internalID: -518341758464404535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_3"
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 96
+        width: 41
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5c723f707babd80800000000000000
+      internalID: -8234067723921406479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_4"
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 96
+        width: 52
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e77d568d0a0ecea0800000000000000
+      internalID: -5850727812702570524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_5"
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 96
+        width: 52
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a431113727a0fb3a0800000000000000
+      internalID: -6647583038302514358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_6"
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f3eda7f4e207020800000000000000
+      internalID: 2337419125503967015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_7"
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 96
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9966382d4cb8bd200800000000000000
+      internalID: 205911885437167257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_8"
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 94
+        width: 49
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e70cbddea2b7030800000000000000
+      internalID: 3493433137038392962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_9"
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6ffada2a0d45c60800000000000000
+      internalID: 7806093451257181873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_10"
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 93
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9428c1e6f625b5090800000000000000
+      internalID: -8044745670825049527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_11"
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 90
+        width: 52
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2eb5432f73ea0b30800000000000000
+      internalID: 4254462933196979756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_12"
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1838d4eee1b7acad0800000000000000
+      internalID: -2681195255368416383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_13"
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a111deb93e9e1a0800000000000000
+      internalID: -6779637505192813966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_14"
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762cd61eaa47384b0800000000000000
+      internalID: -5439375647658098073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_15"
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5845268ad3b886c40800000000000000
+      internalID: 5505803641394713733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_16"
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b21b48f7ad926bb0800000000000000
+      internalID: -4944216096148614479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_17"
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce6bdebb7e8da3f0800000000000000
+      internalID: -887896889387946292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_18"
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ce1425183cceed0800000000000000
+      internalID: -2383315142587585464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_19"
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e90c16852867150800000000000000
+      internalID: 5870022480432766596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_20"
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc27aace2d8f837a0800000000000000
+      internalID: -6397089685882375473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_21"
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbc8e5ad19607f60800000000000000
+      internalID: 8030033711660059611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_22"
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32590726b6e7e870800000000000000
+      internalID: 8712185674184872506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_23"
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbce188f9715cdf80800000000000000
+      internalID: -8080494047107355459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_24"
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb374ea88a637230800000000000000
+      internalID: 3635366459490122697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_25"
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c49b6873d8965a20800000000000000
+      internalID: 3050793831615927492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_26"
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9da0b7f25180cb0800000000000000
+      internalID: -4897641301093459510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_27"
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e76b686b9ff87eb0800000000000000
+      internalID: -4721743166361081880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_28"
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1314180d5e6067510800000000000000
+      internalID: 1546431106163753265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_29"
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3f5f57bcd17a1f0800000000000000
+      internalID: -1033824829763619899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_30"
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f99cd328b5fbe20800000000000000
+      internalID: 3368511661236920145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_31"
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f703d3c3b1e6cd10800000000000000
+      internalID: 2145650434689402870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_32"
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd63196c778237680800000000000000
+      internalID: -8758612355407857955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_33"
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ba463cca13f7140800000000000000
+      internalID: 4719545552589859734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_34"
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd559ea9dddfca710800000000000000
+      internalID: 1706017487095158237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_35"
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a2398ce58e3f4a0800000000000000
+      internalID: -6560644738359023085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_36"
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b55aad10432b5ed0800000000000000
+      internalID: -2424305216126298703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_37"
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd693c7a32e6e3c0800000000000000
+      internalID: -4330525250850034229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_38"
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fc79056dd8a41b0800000000000000
+      internalID: -5671564829105074359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_39"
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e793cee701d0a6200800000000000000
+      internalID: 173965900107233662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_40"
+      rect:
+        serializedVersion: 2
+        x: 2117
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c4958ecb65e3ac0800000000000000
+      internalID: -3873563260140041083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_41"
+      rect:
+        serializedVersion: 2
+        x: 2171
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7707759cd40afa840800000000000000
+      internalID: 5237581147606052983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_42"
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91a1f4c31456a1a0800000000000000
+      internalID: -6798654143583903329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_43"
+      rect:
+        serializedVersion: 2
+        x: 2297
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5252c1a196cacf0800000000000000
+      internalID: -239701119295216215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_44"
+      rect:
+        serializedVersion: 2
+        x: 2343
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9f59e4a4f62d400800000000000000
+      internalID: 347462486197664186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_45"
+      rect:
+        serializedVersion: 2
+        x: 2395
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88eac26c4b8c704a0800000000000000
+      internalID: -6627107647907910008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_46"
+      rect:
+        serializedVersion: 2
+        x: 2437
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9a3d840edfefff0800000000000000
+      internalID: -283810217088554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_47"
+      rect:
+        serializedVersion: 2
+        x: 2491
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8230c1dc3bc07cb00800000000000000
+      internalID: 848661021162472232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_48"
+      rect:
+        serializedVersion: 2
+        x: 2570
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6054605c2be87c2b0800000000000000
+      internalID: -5564321916132113146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_49"
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd02b738fe151950800000000000000
+      internalID: 6419070895321648624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_50"
+      rect:
+        serializedVersion: 2
+        x: 2663
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28699faebf5ac15a0800000000000000
+      internalID: -6549177256705943934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_51"
+      rect:
+        serializedVersion: 2
+        x: 2715
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77b78056ef46ba60800000000000000
+      internalID: 7689421264393844605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_52"
+      rect:
+        serializedVersion: 2
+        x: 2757
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777289caf5b52a530800000000000000
+      internalID: 3864751896712980343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_53"
+      rect:
+        serializedVersion: 2
+        x: 2811
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8a4282bcb1eef40800000000000000
+      internalID: 5759571532819245216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_54"
+      rect:
+        serializedVersion: 2
+        x: 2890
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcb1427efcdb9800800000000000000
+      internalID: 620332359090289919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_55"
+      rect:
+        serializedVersion: 2
+        x: 2937
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b7dd5afa27f3250800000000000000
+      internalID: 5926581733370461048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_56"
+      rect:
+        serializedVersion: 2
+        x: 2983
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6772670f98eadaf90800000000000000
+      internalID: -6940699543240038538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_57"
+      rect:
+        serializedVersion: 2
+        x: 3035
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1585a85efd109030800000000000000
+      internalID: 3499329888713016604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_58"
+      rect:
+        serializedVersion: 2
+        x: 3077
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3d7f72790394930800000000000000
+      internalID: 4127883959230518178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_59"
+      rect:
+        serializedVersion: 2
+        x: 3131
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae31a15a8324401f0800000000000000
+      internalID: -1079665199606524950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_60"
+      rect:
+        serializedVersion: 2
+        x: 3210
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b3d427232e07f00800000000000000
+      internalID: 1112637814254418776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_61"
+      rect:
+        serializedVersion: 2
+        x: 3257
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63ea03cda70e02d0800000000000000
+      internalID: -3310700233187728529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_62"
+      rect:
+        serializedVersion: 2
+        x: 3303
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a83594b7e97a000800000000000000
+      internalID: 47180573459057289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_63"
+      rect:
+        serializedVersion: 2
+        x: 3355
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12b735a8a0b24140800000000000000
+      internalID: 4702515199301104159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_64"
+      rect:
+        serializedVersion: 2
+        x: 3397
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252320af4122bf790800000000000000
+      internalID: -7495359681338920366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_65"
+      rect:
+        serializedVersion: 2
+        x: 3451
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8093ac147b874efa0800000000000000
+      internalID: -5772356093904013048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_66"
+      rect:
+        serializedVersion: 2
+        x: 3530
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5705911342cfd480800000000000000
+      internalID: -8872159147583010979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_67"
+      rect:
+        serializedVersion: 2
+        x: 3577
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8ea19309a4b67f0800000000000000
+      internalID: -618318540539500357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_68"
+      rect:
+        serializedVersion: 2
+        x: 3623
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddc4e04e7e035720800000000000000
+      internalID: 2833624525963578835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_69"
+      rect:
+        serializedVersion: 2
+        x: 3675
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bf98733a1188920800000000000000
+      internalID: 2992661345096825609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_70"
+      rect:
+        serializedVersion: 2
+        x: 3717
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedc983a366ad7360800000000000000
+      internalID: 7169069128719388139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_71"
+      rect:
+        serializedVersion: 2
+        x: 3771
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dfec77d733a0e870800000000000000
+      internalID: 8710141139568357329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_72"
+      rect:
+        serializedVersion: 2
+        x: 3850
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c8c87872d8c72f0800000000000000
+      internalID: -973748218501493658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_73"
+      rect:
+        serializedVersion: 2
+        x: 3897
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd3889d60a64ec40800000000000000
+      internalID: 5540670019224485324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_74"
+      rect:
+        serializedVersion: 2
+        x: 3943
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e49de3613d4a2e0800000000000000
+      internalID: -2115333832460120446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_75"
+      rect:
+        serializedVersion: 2
+        x: 3995
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1435938349601e0800000000000000
+      internalID: -2231933596114664962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_76"
+      rect:
+        serializedVersion: 2
+        x: 4037
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfec913a67ba2ead0800000000000000
+      internalID: -2674386702673785093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_77"
+      rect:
+        serializedVersion: 2
+        x: 4091
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3a71b77e41350f0800000000000000
+      internalID: -1129536097104714765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_78"
+      rect:
+        serializedVersion: 2
+        x: 4170
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51840a1e2b26070f0800000000000000
+      internalID: -1121287786786174955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_79"
+      rect:
+        serializedVersion: 2
+        x: 4217
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc27deae056b5380800000000000000
+      internalID: -8981473918123037474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_80"
+      rect:
+        serializedVersion: 2
+        x: 4263
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d06d906559e61ad0800000000000000
+      internalID: -2731739571051208495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_81"
+      rect:
+        serializedVersion: 2
+        x: 4315
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70de27af8a979cb50800000000000000
+      internalID: 6613951294433586439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_82"
+      rect:
+        serializedVersion: 2
+        x: 4357
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db32f6bb09fb76d0800000000000000
+      internalID: -2991523698748277799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_83"
+      rect:
+        serializedVersion: 2
+        x: 4411
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c2f65538e7bf7b0800000000000000
+      internalID: -5189415043075199926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_84"
+      rect:
+        serializedVersion: 2
+        x: 4490
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1563e3a2e6a46bb40800000000000000
+      internalID: 5455629835621512785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_85"
+      rect:
+        serializedVersion: 2
+        x: 4537
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029b9bbc92ed250c0800000000000000
+      internalID: -4588360799244142304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_86"
+      rect:
+        serializedVersion: 2
+        x: 4583
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4239bad5536d2b0800000000000000
+      internalID: -5560198013515520844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_87"
+      rect:
+        serializedVersion: 2
+        x: 4635
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07911e47c644fe210800000000000000
+      internalID: 1364384444724615536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_88"
+      rect:
+        serializedVersion: 2
+        x: 4677
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf38b2219cf295a0800000000000000
+      internalID: -6515868010568728654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_89"
+      rect:
+        serializedVersion: 2
+        x: 4731
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ae88eece3fa4fc0800000000000000
+      internalID: -3509724760642098652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_90"
+      rect:
+        serializedVersion: 2
+        x: 4810
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488731ca7b5dc99f0800000000000000
+      internalID: -460258077055944572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_91"
+      rect:
+        serializedVersion: 2
+        x: 4857
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662a18075f14bf1d0800000000000000
+      internalID: -3315984178217901466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_92"
+      rect:
+        serializedVersion: 2
+        x: 4903
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5ee0fb981142540800000000000000
+      internalID: 4982126371092227579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_93"
+      rect:
+        serializedVersion: 2
+        x: 4955
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7ddfb7e404b4100800000000000000
+      internalID: 93238923123087323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_94"
+      rect:
+        serializedVersion: 2
+        x: 4997
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d978846b23246c0800000000000000
+      internalID: -4160707347254633082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_95"
+      rect:
+        serializedVersion: 2
+        x: 5051
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b28c9789a922ffa0800000000000000
+      internalID: -5768502364606790987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_96"
+      rect:
+        serializedVersion: 2
+        x: 5130
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193e328df55effc90800000000000000
+      internalID: -7133731084920691823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_97"
+      rect:
+        serializedVersion: 2
+        x: 5177
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e451fc4adfa0f9c0800000000000000
+      internalID: -3895420325546863391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_98"
+      rect:
+        serializedVersion: 2
+        x: 5223
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226c1b4a4014a9840800000000000000
+      internalID: 5231565405343041058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_99"
+      rect:
+        serializedVersion: 2
+        x: 5275
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb1381d75a800d80800000000000000
+      internalID: -8286471204579894321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_100"
+      rect:
+        serializedVersion: 2
+        x: 5317
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0dfc9eabce0a6e0800000000000000
+      internalID: -1828201161181638428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_101"
+      rect:
+        serializedVersion: 2
+        x: 5371
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e59e111c4071b380800000000000000
+      internalID: -8957254711856163359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_102"
+      rect:
+        serializedVersion: 2
+        x: 5450
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09886a292beecbfa0800000000000000
+      internalID: -5783485370718582640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_103"
+      rect:
+        serializedVersion: 2
+        x: 5497
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233e6fb4f79f01480800000000000000
+      internalID: -8930363735945059534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_104"
+      rect:
+        serializedVersion: 2
+        x: 5543
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63576f73465274a0800000000000000
+      internalID: -6597115656244079765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_105"
+      rect:
+        serializedVersion: 2
+        x: 5595
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa0bc575f5f5e4e0800000000000000
+      internalID: -1952884428803208532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_106"
+      rect:
+        serializedVersion: 2
+        x: 5637
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7766167d1363230800000000000000
+      internalID: 3618134151760607197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_107"
+      rect:
+        serializedVersion: 2
+        x: 5691
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fa6364aa0341450800000000000000
+      internalID: 6058520906600722242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_108"
+      rect:
+        serializedVersion: 2
+        x: 5770
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bee108fd993f040800000000000000
+      internalID: 4680253622974343974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_109"
+      rect:
+        serializedVersion: 2
+        x: 5817
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c18be7d135c43ad0800000000000000
+      internalID: -2723335056785702460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_110"
+      rect:
+        serializedVersion: 2
+        x: 5863
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96900f3279b804fa0800000000000000
+      internalID: -5818497237303424663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_111"
+      rect:
+        serializedVersion: 2
+        x: 5915
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467eae4f42c24d530800000000000000
+      internalID: 3878773716312319844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_112"
+      rect:
+        serializedVersion: 2
+        x: 5957
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa39c1c98cc0c5a0800000000000000
+      internalID: -6502972969889219855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_113"
+      rect:
+        serializedVersion: 2
+        x: 6011
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722d760ea6ef66e00800000000000000
+      internalID: 1037796499140366887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_114"
+      rect:
+        serializedVersion: 2
+        x: 6090
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32c1996bea14cc00800000000000000
+      internalID: 919889822281220671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_115"
+      rect:
+        serializedVersion: 2
+        x: 6137
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9aa6d0925899160800000000000000
+      internalID: 7032798704480987630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_116"
+      rect:
+        serializedVersion: 2
+        x: 6183
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e86fc47dc813730800000000000000
+      internalID: 3977114802281942660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_117"
+      rect:
+        serializedVersion: 2
+        x: 6235
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f465090c845d0a0800000000000000
+      internalID: -6857494865709215962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_118"
+      rect:
+        serializedVersion: 2
+        x: 6277
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619aaa8b1bed92ec0800000000000000
+      internalID: -3591094372962490090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_119"
+      rect:
+        serializedVersion: 2
+        x: 6331
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cd6e91266028ed0800000000000000
+      internalID: -2413359431906042828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_120"
+      rect:
+        serializedVersion: 2
+        x: 6410
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd7f06de97dea1d0800000000000000
+      internalID: -3337493196638814799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_121"
+      rect:
+        serializedVersion: 2
+        x: 6457
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1d30de66d3673e0800000000000000
+      internalID: -2056388667575643697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_122"
+      rect:
+        serializedVersion: 2
+        x: 6503
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3684f17b518778fd0800000000000000
+      internalID: -2339769446733756317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_123"
+      rect:
+        serializedVersion: 2
+        x: 6555
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f428074b1183470800000000000000
+      internalID: 8374462973774810979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_124"
+      rect:
+        serializedVersion: 2
+        x: 6597
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b6d7c7090858560800000000000000
+      internalID: 7315394527785478937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_125"
+      rect:
+        serializedVersion: 2
+        x: 6651
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9924a61494e9596d0800000000000000
+      internalID: -2984305140595801447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_126"
+      rect:
+        serializedVersion: 2
+        x: 6730
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bad05ad886935a10800000000000000
+      internalID: 1897025382575561397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_127"
+      rect:
+        serializedVersion: 2
+        x: 6777
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901398a9515a513c0800000000000000
+      internalID: -4389420749597101815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_128"
+      rect:
+        serializedVersion: 2
+        x: 6823
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257eff1701b7c0910800000000000000
+      internalID: 1804952861231015762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_129"
+      rect:
+        serializedVersion: 2
+        x: 6875
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e90f9adc0a72bd0800000000000000
+      internalID: -2654976650131759495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_130"
+      rect:
+        serializedVersion: 2
+        x: 6917
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ccd9b515416b0d0800000000000000
+      internalID: -3407513728397226886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_131"
+      rect:
+        serializedVersion: 2
+        x: 6971
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03484431e5b1cc00800000000000000
+      internalID: 919215777809711886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_132"
+      rect:
+        serializedVersion: 2
+        x: 7050
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8c6c32b155b9d10800000000000000
+      internalID: 2133392423542769908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_133"
+      rect:
+        serializedVersion: 2
+        x: 7097
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feeb4038eebcff770800000000000000
+      internalID: 8646854034835422959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_134"
+      rect:
+        serializedVersion: 2
+        x: 7143
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2377ca5e128ca7460800000000000000
+      internalID: 7240319398864254770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_135"
+      rect:
+        serializedVersion: 2
+        x: 7195
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1729ccf3afecac20800000000000000
+      internalID: 3219211321262810907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_136"
+      rect:
+        serializedVersion: 2
+        x: 7237
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbe703cba682e150800000000000000
+      internalID: 5900426534078376912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_137"
+      rect:
+        serializedVersion: 2
+        x: 7291
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4638cc3d66b36660800000000000000
+      internalID: 7377941194850448970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_138"
+      rect:
+        serializedVersion: 2
+        x: 7370
+        y: 95
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f7ded1623dc1e80800000000000000
+      internalID: -8206452260311564474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_139"
+      rect:
+        serializedVersion: 2
+        x: 7417
+        y: 85
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa06426d099f419d0800000000000000
+      internalID: -2804342267481661265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_140"
+      rect:
+        serializedVersion: 2
+        x: 7463
+        y: 82
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592a8eee9d2eeba90800000000000000
+      internalID: -7296144920649620843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_141"
+      rect:
+        serializedVersion: 2
+        x: 7515
+        y: 92
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ca33cfd36676e70800000000000000
+      internalID: 9108361187790400518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_142"
+      rect:
+        serializedVersion: 2
+        x: 7557
+        y: 85
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785992cbd9c164160800000000000000
+      internalID: 7009321333841040775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_143"
+      rect:
+        serializedVersion: 2
+        x: 7611
+        y: 84
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899d723af27d79950800000000000000
+      internalID: 6455865190459627928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_144"
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d1c1d23f0f70030800000000000000
+      internalID: 3460999765882051983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_145"
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0188073ccee42d50800000000000000
+      internalID: 6711751905552924941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_146"
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac75623ef80de110800000000000000
+      internalID: 1291698555985427622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_147"
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755c3b06f96caf1b0800000000000000
+      internalID: -5621962796994149033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_148"
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a980d610eeb5c570800000000000000
+      internalID: 8486398942514284964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_149"
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6faad0568d30952f0800000000000000
+      internalID: -983750815660528906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_150"
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d297ca19b74eb3330800000000000000
+      internalID: 3691795538936363309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_151"
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71305ba63b21c2f90800000000000000
+      internalID: -6977181160905047273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_152"
+      rect:
+        serializedVersion: 2
+        x: 2668
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ec37874527a0a10800000000000000
+      internalID: 1876437901876907577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_153"
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4315767407af310800000000000000
+      internalID: 1439586482876658881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_154"
+      rect:
+        serializedVersion: 2
+        x: 3308
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985cea2ffd219bef0800000000000000
+      internalID: -92021564325837431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_155"
+      rect:
+        serializedVersion: 2
+        x: 3628
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48691579915b5a7b0800000000000000
+      internalID: -5213561872093964668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_156"
+      rect:
+        serializedVersion: 2
+        x: 3948
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d748213cc95b1b580800000000000000
+      internalID: -8813063310895053699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_157"
+      rect:
+        serializedVersion: 2
+        x: 4268
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e45e4278964ceb0800000000000000
+      internalID: -4700516081907446167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_158"
+      rect:
+        serializedVersion: 2
+        x: 4588
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51aba7f83a8993440800000000000000
+      internalID: 4916128296505883157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_159"
+      rect:
+        serializedVersion: 2
+        x: 4908
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c00fb710683d7400800000000000000
+      internalID: 323476733606953160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_160"
+      rect:
+        serializedVersion: 2
+        x: 5228
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0550c795b23ef3900800000000000000
+      internalID: 666501045198521680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_161"
+      rect:
+        serializedVersion: 2
+        x: 5548
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa1d5fd05e14b390800000000000000
+      internalID: -7803578921632589063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_162"
+      rect:
+        serializedVersion: 2
+        x: 5868
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db0a866efdb36d30800000000000000
+      internalID: 4423588159347624913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_163"
+      rect:
+        serializedVersion: 2
+        x: 6188
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9d977e64528dd30800000000000000
+      internalID: 4456352817744566782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_164"
+      rect:
+        serializedVersion: 2
+        x: 6508
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a009ba17310e73390800000000000000
+      internalID: -7838550252298989558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_165"
+      rect:
+        serializedVersion: 2
+        x: 6828
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9feb8b7f8d36b540800000000000000
+      internalID: 5023270120840753053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_166"
+      rect:
+        serializedVersion: 2
+        x: 7148
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f297ddabdbb82d90800000000000000
+      internalID: -7122236258497621257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tituloAnima\xE7\xE3o-Sheet_167"
+      rect:
+        serializedVersion: 2
+        x: 7468
+        y: 40
+        width: 121
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8042e04cfb6a8250800000000000000
+      internalID: 5947684989060661388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "tituloAnima\xE7\xE3o-Sheet_0": -6536302215699754807
+      "tituloAnima\xE7\xE3o-Sheet_1": 8543550829814751432
+      "tituloAnima\xE7\xE3o-Sheet_10": -8044745670825049527
+      "tituloAnima\xE7\xE3o-Sheet_100": -1828201161181638428
+      "tituloAnima\xE7\xE3o-Sheet_101": -8957254711856163359
+      "tituloAnima\xE7\xE3o-Sheet_102": -5783485370718582640
+      "tituloAnima\xE7\xE3o-Sheet_103": -8930363735945059534
+      "tituloAnima\xE7\xE3o-Sheet_104": -6597115656244079765
+      "tituloAnima\xE7\xE3o-Sheet_105": -1952884428803208532
+      "tituloAnima\xE7\xE3o-Sheet_106": 3618134151760607197
+      "tituloAnima\xE7\xE3o-Sheet_107": 6058520906600722242
+      "tituloAnima\xE7\xE3o-Sheet_108": 4680253622974343974
+      "tituloAnima\xE7\xE3o-Sheet_109": -2723335056785702460
+      "tituloAnima\xE7\xE3o-Sheet_11": 4254462933196979756
+      "tituloAnima\xE7\xE3o-Sheet_110": -5818497237303424663
+      "tituloAnima\xE7\xE3o-Sheet_111": 3878773716312319844
+      "tituloAnima\xE7\xE3o-Sheet_112": -6502972969889219855
+      "tituloAnima\xE7\xE3o-Sheet_113": 1037796499140366887
+      "tituloAnima\xE7\xE3o-Sheet_114": 919889822281220671
+      "tituloAnima\xE7\xE3o-Sheet_115": 7032798704480987630
+      "tituloAnima\xE7\xE3o-Sheet_116": 3977114802281942660
+      "tituloAnima\xE7\xE3o-Sheet_117": -6857494865709215962
+      "tituloAnima\xE7\xE3o-Sheet_118": -3591094372962490090
+      "tituloAnima\xE7\xE3o-Sheet_119": -2413359431906042828
+      "tituloAnima\xE7\xE3o-Sheet_12": -2681195255368416383
+      "tituloAnima\xE7\xE3o-Sheet_120": -3337493196638814799
+      "tituloAnima\xE7\xE3o-Sheet_121": -2056388667575643697
+      "tituloAnima\xE7\xE3o-Sheet_122": -2339769446733756317
+      "tituloAnima\xE7\xE3o-Sheet_123": 8374462973774810979
+      "tituloAnima\xE7\xE3o-Sheet_124": 7315394527785478937
+      "tituloAnima\xE7\xE3o-Sheet_125": -2984305140595801447
+      "tituloAnima\xE7\xE3o-Sheet_126": 1897025382575561397
+      "tituloAnima\xE7\xE3o-Sheet_127": -4389420749597101815
+      "tituloAnima\xE7\xE3o-Sheet_128": 1804952861231015762
+      "tituloAnima\xE7\xE3o-Sheet_129": -2654976650131759495
+      "tituloAnima\xE7\xE3o-Sheet_13": -6779637505192813966
+      "tituloAnima\xE7\xE3o-Sheet_130": -3407513728397226886
+      "tituloAnima\xE7\xE3o-Sheet_131": 919215777809711886
+      "tituloAnima\xE7\xE3o-Sheet_132": 2133392423542769908
+      "tituloAnima\xE7\xE3o-Sheet_133": 8646854034835422959
+      "tituloAnima\xE7\xE3o-Sheet_134": 7240319398864254770
+      "tituloAnima\xE7\xE3o-Sheet_135": 3219211321262810907
+      "tituloAnima\xE7\xE3o-Sheet_136": 5900426534078376912
+      "tituloAnima\xE7\xE3o-Sheet_137": 7377941194850448970
+      "tituloAnima\xE7\xE3o-Sheet_138": -8206452260311564474
+      "tituloAnima\xE7\xE3o-Sheet_139": -2804342267481661265
+      "tituloAnima\xE7\xE3o-Sheet_14": -5439375647658098073
+      "tituloAnima\xE7\xE3o-Sheet_140": -7296144920649620843
+      "tituloAnima\xE7\xE3o-Sheet_141": 9108361187790400518
+      "tituloAnima\xE7\xE3o-Sheet_142": 7009321333841040775
+      "tituloAnima\xE7\xE3o-Sheet_143": 6455865190459627928
+      "tituloAnima\xE7\xE3o-Sheet_144": 3460999765882051983
+      "tituloAnima\xE7\xE3o-Sheet_145": 6711751905552924941
+      "tituloAnima\xE7\xE3o-Sheet_146": 1291698555985427622
+      "tituloAnima\xE7\xE3o-Sheet_147": -5621962796994149033
+      "tituloAnima\xE7\xE3o-Sheet_148": 8486398942514284964
+      "tituloAnima\xE7\xE3o-Sheet_149": -983750815660528906
+      "tituloAnima\xE7\xE3o-Sheet_15": 5505803641394713733
+      "tituloAnima\xE7\xE3o-Sheet_150": 3691795538936363309
+      "tituloAnima\xE7\xE3o-Sheet_151": -6977181160905047273
+      "tituloAnima\xE7\xE3o-Sheet_152": 1876437901876907577
+      "tituloAnima\xE7\xE3o-Sheet_153": 1439586482876658881
+      "tituloAnima\xE7\xE3o-Sheet_154": -92021564325837431
+      "tituloAnima\xE7\xE3o-Sheet_155": -5213561872093964668
+      "tituloAnima\xE7\xE3o-Sheet_156": -8813063310895053699
+      "tituloAnima\xE7\xE3o-Sheet_157": -4700516081907446167
+      "tituloAnima\xE7\xE3o-Sheet_158": 4916128296505883157
+      "tituloAnima\xE7\xE3o-Sheet_159": 323476733606953160
+      "tituloAnima\xE7\xE3o-Sheet_16": -4944216096148614479
+      "tituloAnima\xE7\xE3o-Sheet_160": 666501045198521680
+      "tituloAnima\xE7\xE3o-Sheet_161": -7803578921632589063
+      "tituloAnima\xE7\xE3o-Sheet_162": 4423588159347624913
+      "tituloAnima\xE7\xE3o-Sheet_163": 4456352817744566782
+      "tituloAnima\xE7\xE3o-Sheet_164": -7838550252298989558
+      "tituloAnima\xE7\xE3o-Sheet_165": 5023270120840753053
+      "tituloAnima\xE7\xE3o-Sheet_166": -7122236258497621257
+      "tituloAnima\xE7\xE3o-Sheet_167": 5947684989060661388
+      "tituloAnima\xE7\xE3o-Sheet_17": -887896889387946292
+      "tituloAnima\xE7\xE3o-Sheet_18": -2383315142587585464
+      "tituloAnima\xE7\xE3o-Sheet_19": 5870022480432766596
+      "tituloAnima\xE7\xE3o-Sheet_2": -518341758464404535
+      "tituloAnima\xE7\xE3o-Sheet_20": -6397089685882375473
+      "tituloAnima\xE7\xE3o-Sheet_21": 8030033711660059611
+      "tituloAnima\xE7\xE3o-Sheet_22": 8712185674184872506
+      "tituloAnima\xE7\xE3o-Sheet_23": -8080494047107355459
+      "tituloAnima\xE7\xE3o-Sheet_24": 3635366459490122697
+      "tituloAnima\xE7\xE3o-Sheet_25": 3050793831615927492
+      "tituloAnima\xE7\xE3o-Sheet_26": -4897641301093459510
+      "tituloAnima\xE7\xE3o-Sheet_27": -4721743166361081880
+      "tituloAnima\xE7\xE3o-Sheet_28": 1546431106163753265
+      "tituloAnima\xE7\xE3o-Sheet_29": -1033824829763619899
+      "tituloAnima\xE7\xE3o-Sheet_3": -8234067723921406479
+      "tituloAnima\xE7\xE3o-Sheet_30": 3368511661236920145
+      "tituloAnima\xE7\xE3o-Sheet_31": 2145650434689402870
+      "tituloAnima\xE7\xE3o-Sheet_32": -8758612355407857955
+      "tituloAnima\xE7\xE3o-Sheet_33": 4719545552589859734
+      "tituloAnima\xE7\xE3o-Sheet_34": 1706017487095158237
+      "tituloAnima\xE7\xE3o-Sheet_35": -6560644738359023085
+      "tituloAnima\xE7\xE3o-Sheet_36": -2424305216126298703
+      "tituloAnima\xE7\xE3o-Sheet_37": -4330525250850034229
+      "tituloAnima\xE7\xE3o-Sheet_38": -5671564829105074359
+      "tituloAnima\xE7\xE3o-Sheet_39": 173965900107233662
+      "tituloAnima\xE7\xE3o-Sheet_4": -5850727812702570524
+      "tituloAnima\xE7\xE3o-Sheet_40": -3873563260140041083
+      "tituloAnima\xE7\xE3o-Sheet_41": 5237581147606052983
+      "tituloAnima\xE7\xE3o-Sheet_42": -6798654143583903329
+      "tituloAnima\xE7\xE3o-Sheet_43": -239701119295216215
+      "tituloAnima\xE7\xE3o-Sheet_44": 347462486197664186
+      "tituloAnima\xE7\xE3o-Sheet_45": -6627107647907910008
+      "tituloAnima\xE7\xE3o-Sheet_46": -283810217088554
+      "tituloAnima\xE7\xE3o-Sheet_47": 848661021162472232
+      "tituloAnima\xE7\xE3o-Sheet_48": -5564321916132113146
+      "tituloAnima\xE7\xE3o-Sheet_49": 6419070895321648624
+      "tituloAnima\xE7\xE3o-Sheet_5": -6647583038302514358
+      "tituloAnima\xE7\xE3o-Sheet_50": -6549177256705943934
+      "tituloAnima\xE7\xE3o-Sheet_51": 7689421264393844605
+      "tituloAnima\xE7\xE3o-Sheet_52": 3864751896712980343
+      "tituloAnima\xE7\xE3o-Sheet_53": 5759571532819245216
+      "tituloAnima\xE7\xE3o-Sheet_54": 620332359090289919
+      "tituloAnima\xE7\xE3o-Sheet_55": 5926581733370461048
+      "tituloAnima\xE7\xE3o-Sheet_56": -6940699543240038538
+      "tituloAnima\xE7\xE3o-Sheet_57": 3499329888713016604
+      "tituloAnima\xE7\xE3o-Sheet_58": 4127883959230518178
+      "tituloAnima\xE7\xE3o-Sheet_59": -1079665199606524950
+      "tituloAnima\xE7\xE3o-Sheet_6": 2337419125503967015
+      "tituloAnima\xE7\xE3o-Sheet_60": 1112637814254418776
+      "tituloAnima\xE7\xE3o-Sheet_61": -3310700233187728529
+      "tituloAnima\xE7\xE3o-Sheet_62": 47180573459057289
+      "tituloAnima\xE7\xE3o-Sheet_63": 4702515199301104159
+      "tituloAnima\xE7\xE3o-Sheet_64": -7495359681338920366
+      "tituloAnima\xE7\xE3o-Sheet_65": -5772356093904013048
+      "tituloAnima\xE7\xE3o-Sheet_66": -8872159147583010979
+      "tituloAnima\xE7\xE3o-Sheet_67": -618318540539500357
+      "tituloAnima\xE7\xE3o-Sheet_68": 2833624525963578835
+      "tituloAnima\xE7\xE3o-Sheet_69": 2992661345096825609
+      "tituloAnima\xE7\xE3o-Sheet_7": 205911885437167257
+      "tituloAnima\xE7\xE3o-Sheet_70": 7169069128719388139
+      "tituloAnima\xE7\xE3o-Sheet_71": 8710141139568357329
+      "tituloAnima\xE7\xE3o-Sheet_72": -973748218501493658
+      "tituloAnima\xE7\xE3o-Sheet_73": 5540670019224485324
+      "tituloAnima\xE7\xE3o-Sheet_74": -2115333832460120446
+      "tituloAnima\xE7\xE3o-Sheet_75": -2231933596114664962
+      "tituloAnima\xE7\xE3o-Sheet_76": -2674386702673785093
+      "tituloAnima\xE7\xE3o-Sheet_77": -1129536097104714765
+      "tituloAnima\xE7\xE3o-Sheet_78": -1121287786786174955
+      "tituloAnima\xE7\xE3o-Sheet_79": -8981473918123037474
+      "tituloAnima\xE7\xE3o-Sheet_8": 3493433137038392962
+      "tituloAnima\xE7\xE3o-Sheet_80": -2731739571051208495
+      "tituloAnima\xE7\xE3o-Sheet_81": 6613951294433586439
+      "tituloAnima\xE7\xE3o-Sheet_82": -2991523698748277799
+      "tituloAnima\xE7\xE3o-Sheet_83": -5189415043075199926
+      "tituloAnima\xE7\xE3o-Sheet_84": 5455629835621512785
+      "tituloAnima\xE7\xE3o-Sheet_85": -4588360799244142304
+      "tituloAnima\xE7\xE3o-Sheet_86": -5560198013515520844
+      "tituloAnima\xE7\xE3o-Sheet_87": 1364384444724615536
+      "tituloAnima\xE7\xE3o-Sheet_88": -6515868010568728654
+      "tituloAnima\xE7\xE3o-Sheet_89": -3509724760642098652
+      "tituloAnima\xE7\xE3o-Sheet_9": 7806093451257181873
+      "tituloAnima\xE7\xE3o-Sheet_90": -460258077055944572
+      "tituloAnima\xE7\xE3o-Sheet_91": -3315984178217901466
+      "tituloAnima\xE7\xE3o-Sheet_92": 4982126371092227579
+      "tituloAnima\xE7\xE3o-Sheet_93": 93238923123087323
+      "tituloAnima\xE7\xE3o-Sheet_94": -4160707347254633082
+      "tituloAnima\xE7\xE3o-Sheet_95": -5768502364606790987
+      "tituloAnima\xE7\xE3o-Sheet_96": -7133731084920691823
+      "tituloAnima\xE7\xE3o-Sheet_97": -3895420325546863391
+      "tituloAnima\xE7\xE3o-Sheet_98": 5231565405343041058
+      "tituloAnima\xE7\xE3o-Sheet_99": -8286471204579894321
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
