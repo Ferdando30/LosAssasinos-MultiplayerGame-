@@ -18,7 +18,7 @@ GameObject:
   - component: {fileID: 2074050410224099006}
   - component: {fileID: 4802115130681418020}
   - component: {fileID: 2185906628060661733}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: NPCTest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -281,7 +281,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -356,7 +356,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7431772896987971709}
   - component: {fileID: 260120487247906447}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: triggerKill
   m_TagString: PlayerKillBox
   m_Icon: {fileID: 0}

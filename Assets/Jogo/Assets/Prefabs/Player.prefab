@@ -24,7 +24,7 @@ GameObject:
   - component: {fileID: 7893251762169324717}
   - component: {fileID: 2032132996259302435}
   - component: {fileID: 3121351941836610877}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -421,6 +421,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerFreeze
   ShowTopMostFoldoutHeaderGroup: 1
   cameraFollowTarget: {fileID: 0}
+  IsFrozen:
+    UpdateTraits:
+      MinSecondsBetweenUpdates: 0
+      MaxSecondsBetweenUpdates: 0
+    m_InternalValue: 0
 --- !u!114 &7893251762169324717
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -481,7 +486,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5164204560935058750}
   - component: {fileID: 7604426116083529089}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: triggerKill
   m_TagString: PlayerKillBox
   m_Icon: {fileID: 0}

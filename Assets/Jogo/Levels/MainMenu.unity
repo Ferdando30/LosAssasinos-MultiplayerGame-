@@ -16609,7 +16609,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
   m_ComponentVersion: 1
-  m_AssetsPPU: 34
+  m_AssetsPPU: 40
   m_RefResolutionX: 230
   m_RefResolutionY: 130
   m_CropFrame: 0
@@ -18052,7 +18052,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.AspectRatioFitter
   m_AspectMode: 4
-  m_AspectRatio: 1.77
+  m_AspectRatio: 1.7700001
 --- !u!114 &1680232724
 MonoBehaviour:
   m_ObjectHideFlags: 0
