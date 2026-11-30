@@ -186,10 +186,8 @@ public class TaskManager : NetworkBehaviour
 
     public void ResetTasks()
     {
-        if (!IsServer) 
-        { 
-            return; 
-        }
+        if (!IsServer)
+            return;
 
         for (int i = 0; i < completedTasks.Count; i++)
         {
@@ -197,5 +195,17 @@ public class TaskManager : NetworkBehaviour
         }
 
         allTasksCompleted = false;
+
+        MinigameButton minigameButton =
+            FindFirstObjectByType<MinigameButton>();
+
+        if (minigameButton != null)
+        {
+            minigameButton.ResetMinigames();
+        }
+        else
+        {
+            Debug.LogError("MinigameButton could not be found!");
+        }
     }
 }

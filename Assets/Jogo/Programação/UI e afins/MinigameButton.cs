@@ -245,28 +245,29 @@ public class MinigameButton : NetworkBehaviour, IPointerDownHandler, IPointerUpH
 
     private void OnLightChange(bool previousValue, bool newValue)
     {
-        LightsFather.SetActive(false);
-        Lights.sprite = LightsOff;
+        LightsFather.SetActive(!newValue);
+        Lights.sprite = newValue ? LightsOff : LightsOn;
     }
 
     private void OnPoisonChange(bool previousValue, bool newValue)
     {
-        Drink.sprite = PoisonDrink;
+        Drink.sprite = newValue ? PoisonDrink : NormalDrink;
     }
 
     private void OnPhoneChange(bool previousValue, bool newValue)
     {
-        Phone.sprite = BrokenPhone;
+        Phone.sprite = newValue ? BrokenPhone : NormalPhone;
     }
 
     private void OnAlarmChange(bool previousValue, bool newValue)
     {
-        Alarm.sprite = AlarmOff;
-        AlarmLight.SetActive(false);
+        Alarm.sprite = newValue ? AlarmOff : AlarmOn;
+        AlarmLight.SetActive(!newValue);
     }
+
     private void OnStealKnifeChange(bool previousValue, bool newValue)
     {
-        stealKnife.sprite = KnifeOff;
+        stealKnife.sprite = newValue ? KnifeOff : KnifemOn;
     }
 
     [Rpc(SendTo.Server)]
@@ -297,5 +298,16 @@ public class MinigameButton : NetworkBehaviour, IPointerDownHandler, IPointerUpH
     void KnifeOffRpc()
     {
         StealKnifeChecker.Value = true;
+    }
+    public void ResetMinigames()
+    {
+        if (!IsServer)
+            return;
+
+        LightChecker.Value = false;
+        PoisonChecker.Value = false;
+        PhoneChecker.Value = false;
+        AlarmChecker.Value = false;
+        StealKnifeChecker.Value = false;
     }
 }
