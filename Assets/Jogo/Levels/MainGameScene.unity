@@ -68065,8 +68065,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: TASKS
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6baac1436b6ce514b8469e9f22868466, type: 2}
+  m_sharedMaterial: {fileID: 1562767624873339643, guid: 6baac1436b6ce514b8469e9f22868466, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
