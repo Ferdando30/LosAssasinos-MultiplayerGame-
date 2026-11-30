@@ -30,31 +30,12 @@ public class NPCWander : MonoBehaviour
     {
         body = GetComponent<Rigidbody2D>();
         body.bodyType = RigidbodyType2D.Dynamic;
-
-        Debug.Log("NPC Awake Body Type: " + body.bodyType);
     }
 
     void Start()
-    {
-        NetworkRigidbody2D networkBody =
-            GetComponent<NetworkRigidbody2D>();
-
-        Debug.Log("Rigidbody Type: " + body.bodyType);
-        Debug.Log("Rigidbody Enabled: " + body.simulated);
-        Debug.Log("Network Rigidbody Enabled: " +
-            (networkBody != null && networkBody.enabled));
-
-        StartCoroutine(CheckRigidbody());
-
+    { 
         RandomSkinRpc();
         StartIdle();
-    }
-
-    private System.Collections.IEnumerator CheckRigidbody()
-    {
-        yield return new WaitForSeconds(2f);
-
-        Debug.Log("Rigidbody Type after 2 seconds: " + body.bodyType);
     }
 
     void Update()
