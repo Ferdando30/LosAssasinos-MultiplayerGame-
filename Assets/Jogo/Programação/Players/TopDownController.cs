@@ -17,6 +17,7 @@ public class TopDownController : NetworkBehaviour
     private bool AtualFlipX;
     public float timer;
     private GameObject slasherCostume;
+    private PlayerMask playerMask;
 
     void Start()
     {
@@ -43,6 +44,7 @@ public class TopDownController : NetworkBehaviour
         {
             timer = 0f;
             GetCostumeReference();
+            GetTaskReference();
         }
     }
 
@@ -87,6 +89,15 @@ public class TopDownController : NetworkBehaviour
             slasherCostume = obj;
         }
         print(slasherCostume.ToString());
+    }
+
+    private void GetTaskReference()
+    {
+        GameObject[] gobjects = GameObject.FindGameObjectsWithTag("TaskList");
+        foreach (GameObject obj in gobjects)
+        {
+            playerMask.taskManager = playerMask.taskManager = obj.GetComponent<TaskManager>();
+        }
     }
 
     [Rpc(SendTo.Server)]

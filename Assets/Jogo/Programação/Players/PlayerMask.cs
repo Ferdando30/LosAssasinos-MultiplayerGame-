@@ -10,14 +10,23 @@ public class PlayerMask : NetworkBehaviour
         NetworkVariableWritePermission.Server
     );
 
-    
+    public TaskManager taskManager;
+
+    private Coroutine maskCoroutine;
 
     public void GetMask()
     {
-        if (!IsServer) return;
+        if (!IsServer)
+            return;
 
         HasMask.Value = true;
-        StartCoroutine(MaskTimer());
+
+        if (maskCoroutine != null)
+        {
+            StopCoroutine(maskCoroutine);
+        }
+
+        maskCoroutine = StartCoroutine(MaskTimer());
     }
 
     IEnumerator MaskTimer()
@@ -25,5 +34,9 @@ public class PlayerMask : NetworkBehaviour
         yield return new WaitForSeconds(10f);
 
         HasMask.Value = false;
+
+        taskManager.ResetTasks();
+
+        maskCoroutine = null;
     }
 }

@@ -150,4 +150,19 @@ public class TaskManager : NetworkBehaviour
 
         networkObject.Spawn();
     }
+
+    public void ResetTasks()
+    {
+        if (!IsServer) 
+        { 
+            return; 
+        }
+
+        for (int i = 0; i < completedTasks.Count; i++)
+        {
+            completedTasks[i] = false;
+        }
+
+        allTasksCompleted = false;
+    }
 }
