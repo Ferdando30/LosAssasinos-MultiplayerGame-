@@ -17,7 +17,7 @@ public class PlayerFreeze : NetworkBehaviour
 
     private Animator animator;
 
-    private NetworkVariable<bool> IsFrozen = new NetworkVariable<bool>(
+    public NetworkVariable<bool> IsFrozen = new NetworkVariable<bool>(
         false,
         NetworkVariableReadPermission.Everyone,
         NetworkVariableWritePermission.Server
@@ -84,6 +84,14 @@ public class PlayerFreeze : NetworkBehaviour
         else
         {
             FrozenBy.Value = default;
+        }
+
+        if (frozen)
+        {
+            TaskManager manager = FindFirstObjectByType<TaskManager>();
+
+            if (manager != null)
+                manager.CheckLastPlayerStanding();
         }
     }
 

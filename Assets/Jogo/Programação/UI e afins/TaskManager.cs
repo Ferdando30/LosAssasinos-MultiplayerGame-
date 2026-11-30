@@ -10,7 +10,12 @@ public class TaskManager : NetworkBehaviour
 
     public GameObject assassinClothes;
 
+    public GameObject victoryScreen;
+
     private bool allTasksCompleted = false;
+
+    private bool gameEnded = false;
+    private ulong winnerID;
 
     public override void OnNetworkSpawn()
     {
@@ -207,5 +212,48 @@ public class TaskManager : NetworkBehaviour
         {
             Debug.LogError("MinigameButton could not be found!");
         }
+    }
+
+    public void CheckLastPlayerStanding()
+    {
+        if (!IsServer || gameEnded)
+            return;
+
+        int alivePlayers = 0;
+        ulong lastPlayerID = 0;
+
+        foreach (var client in NetworkManager.Singleton.ConnectedClientsList)
+        {
+            NetworkObject player = client.PlayerObject;
+
+            if (player == null)
+                continue;
+
+            PlayerFreeze freeze = player.GetComponent<PlayerFreeze>();
+
+            if (freeze != null && !freeze.IsFrozen.Value)
+            {
+                alivePlayers++;
+                lastPlayerID = client.ClientId;
+            }
+        }
+
+        if (alivePlayers == 1)
+        {
+            gameEnded = true;
+            winnerID = lastPlayerID;
+
+            AnnounceWinnerRpc(winnerID);
+
+            Debug.Log("PLAYER " + winnerID + " WON!");
+        }
+    }
+
+    [Rpc(SendTo.ClientsAndHost)]
+    private void AnnounceWinnerRpc(ulong playerID)
+    {
+        Debug.Log("The winner is player: " + playerID);
+
+        victoryScreen.active = true;
     }
 }
