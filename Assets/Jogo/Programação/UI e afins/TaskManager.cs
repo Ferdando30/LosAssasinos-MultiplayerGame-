@@ -71,10 +71,13 @@ public class TaskManager : NetworkBehaviour
             {
                 return;
             }
-
-            allTasksCompleted = true;
-            SelectWinner();
         }
+        if (allTasksCompleted)
+        {
+            return;
+        }
+        allTasksCompleted = true;
+        SelectWinner();
     }
 
     private void SelectWinner()
@@ -118,18 +121,33 @@ public class TaskManager : NetworkBehaviour
 
     private void SpawnCostume(ulong winnerID)
     {
-        if (!NetworkManager.Singleton.ConnectedClients.TryGetValue(winnerID, out var client))
+        if (!NetworkManager.Singleton.ConnectedClients.TryGetValue(
+            winnerID, out var client))
         {
             return;
         }
+
         if (client.PlayerObject == null)
         {
             return;
         }
 
-        Vector3 spawnPosition = client.PlayerObject.transform.position + Vector3.down * 1.5f;
+        Vector3 spawnPosition =
+            client.PlayerObject.transform.position + Vector3.down * 1.5f;
 
-        GameObject costume = Instantiate(assassinClothes, spawnPosition, Quaternion.identity);
-        costume.GetComponent<NetworkObject>().Spawn();
+        GameObject costume = Instantiate(
+            assassinClothes, spawnPosition, Quaternion.identity);
+
+        NetworkObject networkObject =
+            costume.GetComponent<NetworkObject>();
+
+        if (networkObject == null)
+        {
+            Debug.LogError("Assassin clothes have no NetworkObject!");
+            Destroy(costume);
+            return;
+        }
+
+        networkObject.Spawn();
     }
 }
