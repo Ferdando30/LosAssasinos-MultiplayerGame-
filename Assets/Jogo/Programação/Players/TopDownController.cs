@@ -22,6 +22,8 @@ public class TopDownController : NetworkBehaviour
     void Start()
     {
         RandomSkinRpc();
+        playerMask = GetComponent<PlayerMask>();
+        RandomSkinRpc();
     }
 
     public void OnMove(InputAction.CallbackContext context)
@@ -80,23 +82,57 @@ public class TopDownController : NetworkBehaviour
             }
         }
     }
-    
+
     private void GetCostumeReference()
     {
         GameObject[] gobjects = GameObject.FindGameObjectsWithTag("Costume");
-        foreach (GameObject obj in gobjects)
+
+        if (gobjects.Length == 0)
         {
-            slasherCostume = obj;
+            slasherCostume = null;
+            Debug.Log("No costume currently exists.");
+            return;
         }
-        print(slasherCostume.ToString());
+
+        slasherCostume = gobjects[0];
+
+        Debug.Log("Costume reference found: " + slasherCostume.name);
     }
 
     private void GetTaskReference()
     {
+        if (playerMask == null)
+            return;
+
         GameObject[] gobjects = GameObject.FindGameObjectsWithTag("TaskList");
+
         foreach (GameObject obj in gobjects)
         {
-            playerMask.taskManager = playerMask.taskManager = obj.GetComponent<TaskManager>();
+            TaskManager manager = obj.GetComponent<TaskManager>();
+
+            if (manager != null)
+            {
+                playerMask.taskManager = manager;
+                return;
+            }
+        }
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Costume"))
+        {
+            slasherCostume = other.gameObject;
+            Debug.Log("Costume detected!");
+        }
+    }
+
+    private void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.gameObject == slasherCostume)
+        {
+            slasherCostume = null;
+            Debug.Log("Costume is no longer in range.");
         }
     }
 

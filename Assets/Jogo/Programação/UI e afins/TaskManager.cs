@@ -68,14 +68,12 @@ public class TaskManager : NetworkBehaviour
         foreach (bool completed in completedTasks)
         {
             if (!completed)
-            {
                 return;
-            }
         }
+
         if (allTasksCompleted)
-        {
             return;
-        }
+
         allTasksCompleted = true;
         SelectWinner();
     }
@@ -121,6 +119,17 @@ public class TaskManager : NetworkBehaviour
 
     private void SpawnCostume(ulong winnerID)
     {
+        Debug.Log("SpawnCostume called. IsServer: " + IsServer);
+
+        if (!IsServer)
+            return;
+
+        if (assassinClothes == null)
+        {
+            Debug.LogError("Assassin Clothes prefab is not assigned!");
+            return;
+        }
+
         if (!NetworkManager.Singleton.ConnectedClients.TryGetValue(
             winnerID, out var client))
         {
@@ -128,27 +137,36 @@ public class TaskManager : NetworkBehaviour
         }
 
         if (client.PlayerObject == null)
-        {
             return;
-        }
 
         Vector3 spawnPosition =
             client.PlayerObject.transform.position + Vector3.down * 1.5f;
 
         GameObject costume = Instantiate(
-            assassinClothes, spawnPosition, Quaternion.identity);
+            assassinClothes,
+            spawnPosition,
+            Quaternion.identity
+        );
 
-        NetworkObject networkObject =
-            costume.GetComponent<NetworkObject>();
+        NetworkObject networkObject = costume.GetComponent<NetworkObject>();
 
         if (networkObject == null)
         {
-            Debug.LogError("Assassin clothes have no NetworkObject!");
+            Debug.LogError("Assassin Clothes prefab has no NetworkObject!");
+            Destroy(costume);
+            return;
+        }
+
+        if (networkObject.IsSpawned)
+        {
+            Debug.LogError("Costume is already spawned before calling Spawn()!");
             Destroy(costume);
             return;
         }
 
         networkObject.Spawn();
+
+        Debug.Log("Costume successfully spawned!");
     }
 
     public void ResetTasks()
