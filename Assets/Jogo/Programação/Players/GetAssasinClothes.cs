@@ -15,6 +15,7 @@ public class GetAssasinClothes : NetworkBehaviour
     public List<RuntimeAnimatorController> NormalControler;
 
     private bool hasClothes = false;
+    private NetworkObject currentCostume;
 
     private HashSet<ulong> maskConfirmed = new HashSet<ulong>();
 
@@ -47,21 +48,22 @@ public class GetAssasinClothes : NetworkBehaviour
 
         foreach (Collider2D col in AssasinColiders)
         {
-            if (col.bounds.Contains(playerLocal.position))
+            if (col != null && col.bounds.Contains(playerLocal.position))
             {
                 InMask = true;
+                currentCostume = col.GetComponent<NetworkObject>();
                 break;
             }
         }
 
         if (InMask)
         {
-           
             BtnImage.enabled = true;
         }
         else
         {
             BtnImage.enabled = false;
+            currentCostume = null;
         }
     }
 
@@ -81,6 +83,7 @@ public class GetAssasinClothes : NetworkBehaviour
 
         Zonas();
         VerificarMascara();
+        AssasinColiders.RemoveAll(col => col == null);
     }
 
     private void VerificarMascara()
@@ -114,28 +117,48 @@ public class GetAssasinClothes : NetworkBehaviour
 
     public void BotaoTrocarSkin()
     {
-        ChangeSkinRpc();
+        if (currentCostume == null || !currentCostume.IsSpawned)
+            return;
+
+        ChangeSkinRpc(currentCostume.NetworkObjectId);
     }
 
     [Rpc(SendTo.Server)]
-    public void ChangeSkinRpc(RpcParams rpcParams = default)
+    public void ChangeSkinRpc(ulong costumeId, RpcParams rpcParams = default)
     {
         ulong clientId = rpcParams.Receive.SenderClientId;
 
-        foreach (NetworkObject player in FindObjectsByType<NetworkObject>(FindObjectsSortMode.None))
-        {
-            if (player.OwnerClientId == clientId && player.CompareTag("Player"))
-            {
-                PlayerMask mask = player.GetComponent<PlayerMask>();
+        // Find the player's NetworkObject
+        if (!NetworkManager.Singleton.ConnectedClients.TryGetValue(
+            clientId, out var client))
+            return;
 
-                if (mask != null)
-                {
-                    mask.GetMask();
-                }
+        NetworkObject player = client.PlayerObject;
 
-                break;
-            }
-        }
+        if (player == null)
+            return;
+
+        // Find the costume on the server
+        if (!NetworkManager.Singleton.SpawnManager.SpawnedObjects.TryGetValue(
+            costumeId, out NetworkObject costume))
+            return;
+
+        if (!costume.CompareTag("Costume"))
+            return;
+
+        // Verify that the player is close enough
+        if (Vector2.Distance(player.transform.position, costume.transform.position) > 2f)
+            return;
+
+        PlayerMask mask = player.GetComponent<PlayerMask>();
+
+        if (mask == null)
+            return;
+
+        mask.GetMask();
+
+        // Despawn the costume for everyone
+        costume.Despawn(true);
 
         ChangeSkinOnAllClientsRpc(clientId);
     }
