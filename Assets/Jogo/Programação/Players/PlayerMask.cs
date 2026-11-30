@@ -14,6 +14,11 @@ public class PlayerMask : NetworkBehaviour
 
     private Coroutine maskCoroutine;
 
+    AudioManager AudioManagerObj;
+    private void Awake()
+    {
+        AudioManagerObj = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
+    }
 
     public void GetMask()
     {
@@ -21,6 +26,8 @@ public class PlayerMask : NetworkBehaviour
             return;
 
         HasMask.Value = true;
+        AudioManagerObj.MusicSource.clip = AudioManagerObj.musicassasino;
+        AudioManagerObj.MusicSource.Play();
 
         if (maskCoroutine != null)
         {
@@ -35,6 +42,8 @@ public class PlayerMask : NetworkBehaviour
         yield return new WaitForSeconds(10f);
 
         HasMask.Value = false;
+        AudioManagerObj.MusicSource.clip = AudioManagerObj.musicafesta;
+        AudioManagerObj.MusicSource.Play();
 
         taskManager = FindFirstObjectByType<TaskManager>();
 

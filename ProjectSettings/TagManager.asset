@@ -9,6 +9,8 @@ TagManager:
   - PlayerKillBox
   - Costume
   - TaskList
+  - Audio
+  - Musica
   layers:
   - Default
   - TransparentFX

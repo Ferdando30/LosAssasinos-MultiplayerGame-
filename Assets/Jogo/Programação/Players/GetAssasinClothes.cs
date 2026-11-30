@@ -19,7 +19,12 @@ public class GetAssasinClothes : NetworkBehaviour
 
     private HashSet<ulong> maskConfirmed = new HashSet<ulong>();
 
-    
+    AudioManager AudioManagerObj;
+
+    private void Awake()
+    {
+        AudioManagerObj = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
+    }
 
     private void EncontrarPlayerLocal()
     {
@@ -121,6 +126,8 @@ public class GetAssasinClothes : NetworkBehaviour
             return;
 
         ChangeSkinRpc(currentCostume.NetworkObjectId);
+
+        AudioManagerObj.SFXPlay(AudioManagerObj.killerClothes);
     }
 
     [Rpc(SendTo.Server)]

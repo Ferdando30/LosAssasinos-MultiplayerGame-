@@ -7,6 +7,8 @@ public class PlayerFreeze : NetworkBehaviour
     [Header("Alvo da câmera")]
     [SerializeField] private Transform cameraFollowTarget;
 
+    AudioManager AudioManagerObj;
+
     private Transform CameraTarget =>
         cameraFollowTarget != null ? cameraFollowTarget : transform;
 
@@ -27,6 +29,11 @@ public class PlayerFreeze : NetworkBehaviour
             NetworkVariableReadPermission.Everyone,
             NetworkVariableWritePermission.Server
         );
+
+    private void Awake()
+    {
+        AudioManagerObj = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
+    }
 
     public override void OnNetworkSpawn()
     {
@@ -99,6 +106,7 @@ public class PlayerFreeze : NetworkBehaviour
                 joystick.gameObject.SetActive(false);
             if (animator != null)
                 animator.SetBool("Dead", true);
+            AudioManagerObj.SFXPlay(AudioManagerObj.bodyfall);
 
             if (FrozenBy.Value.TryGet(out NetworkObject attacker))
             {

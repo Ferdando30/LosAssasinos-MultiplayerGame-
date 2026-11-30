@@ -16,8 +16,13 @@ public class KillOtherPlayer : NetworkBehaviour
 
     private Rigidbody2D rbTarget;
     private NetworkObject playerTarget;
+    AudioManager AudioManagerObj;
 
     //public NetworkVariable<bool> RbChecker = new NetworkVariable<bool>(false, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Server);
+     private void Awake()
+    {
+        AudioManagerObj = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
+    }
 
     private void EncontrarPlayerLocal()
     {
@@ -106,6 +111,7 @@ public class KillOtherPlayer : NetworkBehaviour
             return;
 
         animator.SetBool("Kill", true);
+        AudioManagerObj.SFXPlay(AudioManagerObj.kill);
         StartCoroutine(ResetKillAnimation());
 
         FreezeTargetRpc(

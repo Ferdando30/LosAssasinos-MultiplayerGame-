@@ -73998,6 +73998,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
   VideoPlayer: {fileID: 1851629179}
   JoyStick: {fileID: 1471485171}
+  MusicManager: {fileID: 0}
   TaskScreen: {fileID: 453124653}
   TaskTxt: {fileID: 1124848731}
 --- !u!1001 &1856158302

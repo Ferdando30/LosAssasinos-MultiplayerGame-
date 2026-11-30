@@ -11,6 +11,8 @@ public class MinigameButton : NetworkBehaviour, IPointerDownHandler, IPointerUpH
 
     private TaskReporter taskReporter;
 
+    AudioManager AudioManagerObj;
+
     [Header("Colliders")]
     public string currentZone = "Nenhuma";
     public Collider2D lightZone;
@@ -58,6 +60,11 @@ public class MinigameButton : NetworkBehaviour, IPointerDownHandler, IPointerUpH
     public Sprite LightsOff;
 
     //--------------------------------------------- (trigger)
+
+    private void Awake()
+    {
+        AudioManagerObj = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
+    }
     private void EncontrarPlayerLocal()
     {
         if (playerLocal != null)
@@ -164,31 +171,37 @@ public class MinigameButton : NetworkBehaviour, IPointerDownHandler, IPointerUpH
             {
                 CompleteTask(0);
                 TurnLightsOffRpc();
+                AudioManagerObj.SFXPlay(AudioManagerObj.WireCut);
             }
             else if (currentZone == "PoisonMiniGame")
             {
                 CompleteTask(3);
                 PoisonDrinkRpc();
+                AudioManagerObj.SFXPlay(AudioManagerObj.drink);
             }
             else if (currentZone == "ArmarioMiniGame")
             {
                 if (playerController != null)
                     playerController.RandomSkinRpc();
+                AudioManagerObj.SFXPlay(AudioManagerObj.clothes);
             }
             else if (currentZone == "PhoneMiniGame")
             {
                 CompleteTask(1);
                 PhoneBreakRpc();
+                AudioManagerObj.SFXPlay(AudioManagerObj.WireCut);
             }
             else if (currentZone == "AlarmMiniGame")
             {
                 CompleteTask(4);
                 AlarmOffRpc();
+                AudioManagerObj.SFXPlay(AudioManagerObj.WireCut);
             }
             else if (currentZone == "StealKnifeMiniGame")
             {
                 CompleteTask(2);
                 KnifeOffRpc();
+                AudioManagerObj.SFXPlay(AudioManagerObj.knifeTask);
             }
         }
     }
