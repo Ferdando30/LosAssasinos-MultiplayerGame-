@@ -39,7 +39,7 @@ public class PlayerMask : NetworkBehaviour
 
     IEnumerator MaskTimer()
     {
-        yield return new WaitForSeconds(10f);
+        yield return new WaitForSeconds(40f);
 
         HasMask.Value = false;
         AudioManagerObj.MusicSource.clip = AudioManagerObj.musicafesta;
